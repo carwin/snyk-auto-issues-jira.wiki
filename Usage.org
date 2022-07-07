@@ -15,7 +15,8 @@ Creating a new Snyk webhook is a relatively simple process. Review the official 
 
 The necessary information about your /consumer/ can be found by clicking the ~Snyk Webhook Info~ button on your Jira project's App settings page. The resulting modal window contains this application's callback URL, as well as an example cURL request which can be used to quickly get up and running.
 
-* Configuration
+* Configuring the Jira App
+
 This integration does one particular thing and it does that thing well. When applications are written with a singular purpose, their configurable options tend to be rather sparse - Snyk Auto-Issues for Jira is no exception!
 
 ** Snyk Project Settings
