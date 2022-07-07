@@ -5,7 +5,7 @@ This Jira application functions by consuming a webhook from [[Snyk|https://snyk.
 
 You will only need to set up the Snyk webhook once to cover your entire Jira instance. Each *project* within that Jira instance is then configured separately.
 
-> #### Note: 
+> **`Note`**: 
 > The features necessary for this application to function are available only to Paid and Enterprise Snyk customers.  
 > [[Sign up for a new Snyk account here|https://app.snyk.io/login]]
 
