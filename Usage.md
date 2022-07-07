@@ -1,0 +1,1 @@
+This section of the wiki contains information most relevant to end users of Snyk Auto-Issues for Jira.
