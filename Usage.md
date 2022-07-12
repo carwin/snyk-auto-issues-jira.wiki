@@ -7,7 +7,7 @@ You will only need to set up the Snyk webhook once to cover your entire Jira ins
 
 > **`Note`**: 
 > The features necessary for this application to function are available only to Paid and Enterprise Snyk customers.  
-> [[Sign up for a new Snyk account here|https://app.snyk.io/login]]
+> [[Sign up for a new Snyk account here|https://app.snyk.io/login?utm_medium=Partner&utm_source=Atlassian&utm_campaign=Bitbucket-signup-page]]
 
 Creating a new Snyk webhook is a relatively simple process. Review the official Snyk documentation, [[here |https://docs.snyk.io/integrations/snyk-webhooks#snyk-webhooks-for-snyk-api]], for a complete overview. For users in a hurry, continue to the next paragraph for the nuts and bolts.
 
